@@ -12,6 +12,9 @@ The per-app support and privacy pages are **not** here: they are project Pages f
 a same-named folder here, so never add a top-level folder named after an app repo
 (`hingebox`, `knock-knock-duo`, `taco-fold`, `whereabouts-duo`, `preamble-duo`, `fourfold-duo`, `desktop-95`, ...).
 
+The exception is `/vox/` (Vox Inbox): its app repo, `voice-inbox`, is private. The originals are in that repo's
+`AppStore/site/`; edit them there and copy them here.
+
 ## Flip an app to live (when Apple approves it)
 
 Edit `data/apps.json` (the GitHub web editor is fine): set that app's `"status"` from
